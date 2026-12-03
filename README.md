@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=80&duration=1700&pause=1800&color=00F5FF&center=true&vCenter=true&width=1300&height=120&lines=Adam+Ghanem" alt="Adam Ghanem" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=27&duration=2300&pause=900&color=FF3131&center=true&vCenter=true&width=1100&height=50&lines=%3E+Cybersecurity+%26+Networking+Student;%3E+SOC+Analyst+in+Progress;%3E+Blue+Team+%7C+Detection+Engineering" alt="animated red role" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=900&size=27&duration=2300&pause=900&color=FF3131&center=true&vCenter=true&width=1100&height=50&lines=%3E+Cybersecurity+%26+Networking+;%3E+SOC+Analyst+in+Progress;%3E+Blue+Team+%7C+Detection+Engineering" alt="animated red role" />
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=800&size=20&duration=2200&pause=750&color=FF3131&center=true&vCenter=true&width=1100&height=40&lines=SIEM+%C2%B7+Threat+Hunting+%C2%B7+Incident+Response;Network+Defense+%C2%B7+AI+Security+%C2%B7+Log+Analysis;Turning+logs+and+alerts+into+security+visibility" alt="animated red focus" />
 
@@ -25,7 +25,7 @@
 
 ## Profile
 
-I’m **Adam Ghanem**, a DUT cybersecurity and networking student building practical tools for **SOC work, detection engineering, pentest-adjacent defensive analysis, and network defense**. I learn by turning security workflows into small, explainable, and safe-to-run projects.
+I’m **Adam Ghanem**, a cybersecurity and networking student building practical tools for **SOC work, detection engineering, pentest-adjacent defensive analysis, and network defense**. I learn by turning security workflows into small, explainable, and safe-to-run projects.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Adam-Ghanem/Adam-Ghanem/main/assets/adam_ghanem_terminal.svg?v=profile-compact-1" width="100%" alt="Adam Ghanem ASCII portrait terminal with whoami prompt" />
